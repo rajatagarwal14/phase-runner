@@ -2,7 +2,9 @@
 
 A small side-scrolling run-and-gun with a 4D twist: the world has 3 phases, and you can only hit (and be hit by) things in your own phase.
 
-Open `index.html` in a browser. No install, no dependencies.
+Play: https://rajatagarwal14.github.io/phase-runner/
+
+Or open `index.html` in a browser. No install, no dependencies. On phones and tablets, on-screen buttons appear automatically.
 
 | Keys | Action |
 |---|---|
